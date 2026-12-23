@@ -1,11 +1,11 @@
 # unix-print ≤ 1.3.2 — OS command injection in `print()` (CWE-78)
 
-![status](https://img.shields.io/badge/status-embargoed-orange?style=flat-square)
+![status](https://img.shields.io/badge/status-public%2C%20unfixed-b60205?style=flat-square)
 ![CWE](https://img.shields.io/badge/CWE-78-555?style=flat-square)
 ![CVSS 3.1](https://img.shields.io/badge/CVSS%203.1-9.8%20Critical-b60205?style=flat-square)
 ![npm](https://img.shields.io/badge/npm-unix--print%20%E2%89%A4%201.3.2-cb3837?style=flat-square&logo=npm)
 
-> **Private until the CVE is published.** Reported to VulnCheck (CNA) for coordinated disclosure on 2026-12-17.
+> **Public, unfixed.** Upstream: [PR #33](https://github.com/artiebits/unix-print/pull/33) (2024, another contributor) and [issue #37](https://github.com/artiebits/unix-print/issues/37). No CVE. Step-by-step analysis in [WRITEUP.md](WRITEUP.md).
 
 ## TL;DR
 
@@ -67,8 +67,9 @@ Same pattern in `getPrinterData()` (`lpstat -lp ${printer}`).
 
 | Date | Event |
 |---|---|
-| 2026-12-17 | Found, PoC written, reported to VulnCheck (submission `183bc374-…`) |
-| — | Vendor notified by VulnCheck |
-| — | CVE assigned / published → make this repository public |
+| 2024-08-31 | PR #33 opened by another contributor |
+| 2026-12-17 | Found independently, reported to VulnCheck |
+| 2026-12-22 | VulnCheck confirms, closes without a CVE (unmaintained package) |
+| 2026-12-22 | Issue #37 opened, repository made public |
 
 Run only on machines you own. Author: **Thales Matheus Vasconcelos** ([@0xVyper](https://github.com/0xVyper) · [duality.zip](https://duality.zip)).

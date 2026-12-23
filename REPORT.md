@@ -78,4 +78,6 @@ Use `child_process.execFile("lp", argv)` (no shell) and pass `file`, `-d`, `prin
 
 ## Prior reports
 
-No advisory exists in GitHub Advisory Database, OSV or the npm audit feed for `unix-print`, and the repository has no issue or PR mentioning injection (checked 2026-12-17).
+No advisory in GitHub Advisory Database or OSV (checked 2026-12-17).
+
+Correction (2026-12-22): an earlier version of this report said the repository had no issue or PR about injection. That was wrong. PR #33, opened by another contributor on 2024-08-31, reports the printer-name case and proposes an `execFile` fix.
