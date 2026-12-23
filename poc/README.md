@@ -1,6 +1,6 @@
 # unix-print <= 1.3.2 — OS command injection PoC
 
-PRIVATE until coordinated disclosure. Run only on your own machine.
+Public, unfixed upstream. Run only on your own machine.
 
     ./run.sh        # needs node + npm; installs unix-print@1.3.2 locally (no install scripts)
 
@@ -12,4 +12,4 @@ PRIVATE until coordinated disclosure. Run only on your own machine.
 | fixed-print.js / check-fix.js | proposed fix with `execFile` + argv; same payload does nothing |
 
 Expected: vectors 1–3 print `[+] ... uid=...`, vector 4 prints `[+] fixed`.
-See ../REPORT.md for the write-up.
+See ../WRITEUP.md for the write-up.
